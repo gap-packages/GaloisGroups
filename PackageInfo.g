@@ -34,7 +34,7 @@ Persons := [
                   IsMaintainer := true,
                   FirstNames := "Vincent",
                   LastName := "Delecroix",
-                  WWWHome := "http://www.labri.fr/perso/vdelecro/",
+                  WWWHome := "https://www.labri.fr/perso/vdelecro/",
                   Email := "vincent.delecroix@u-bordeaux.fr",
                   PostalAddress := Concatenation(
                                                  "LaBRI, UMR 5800",
