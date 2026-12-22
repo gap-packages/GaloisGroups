@@ -4,7 +4,7 @@
 
 # The GAP 4 package `GaloisGroups'
 
-This package implements the computation of Galois group.
+This package implements the computation of Galois groups.
 
 For arithmetic computations, the package relies on
 [PARI/GP](https://pari.math.u-bordeaux.fr/)  called via the PARIInterface
@@ -26,8 +26,8 @@ as well as the development version of PARI/GP (see Installation below)
 ## Installation
 
 For the moment you need to use the development version of pari
-that implement function unavailable in PARI/GP 2.11 (e.g. `ZpXQX_liftroots`).
-If you need the compiler to know about a special location of PARI/GP runs
+that implements functions unavailable in PARI/GP 2.11 (e.g. `ZpXQX_liftroots`).
+If you need the compiler to know about a special location of PARI/GP run
 configure with appropriate options
 
     $ ./configure [GAPPATH] --with-pari [PARIPATH]
